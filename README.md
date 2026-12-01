@@ -34,4 +34,6 @@ currently the state is still rather messy , I still plan to abstract everything 
 
 ### random notes 
 
-this project has taught me a lot in rust and in optimizing code to be faster , and some linear algebra (god bless 3blue1browns series)
+overall fun 9/10
+
+this project has taught me a lot in rust and in optimizing code to be faster , and some linear algebra (god bless 3blue1browns series )
